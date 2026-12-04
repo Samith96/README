@@ -151,22 +151,6 @@ Developing software applications and backend systems using modern programming la
 
 ---
 
-## 💡 Projects to Build & Showcase
-
-| Project | Technologies |
-|---|---|
-| 🌐 Personal Portfolio Website | HTML, CSS, JavaScript |
-| 🎨 Modern Landing Page | HTML, CSS, JavaScript |
-| 🌦️ Weather Dashboard | JavaScript, Weather API |
-| ✅ Task Management Application | React, JavaScript, CSS |
-| 🛍️ E-Commerce Frontend | HTML, CSS, JavaScript |
-| 📚 Library Management System | Java, Spring Boot, MySQL |
-| 📊 Interactive Analytics Dashboard | Python, Streamlit |
-
-*These are portfolio project ideas, not claims of completed projects.*
-
----
-
 ## 📚 Currently Learning & Exploring
 
 - Advanced JavaScript and React Development
