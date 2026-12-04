@@ -2,10 +2,10 @@
 <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:06B6D4&height=230&section=header&text=SAMITH%20DISSANAYAKE&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20Applied%20IT&descSize=16&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:06B6D4&height=230&section=header&text=SAMITH%20DISSANAYAKE&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Applied%20IT%20%7C%20Software%20Developer&descSize=17&descAlignY=58" width="100%" />
 
 <!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Full-Stack+Development+Enthusiast;Exploring+Artificial+Intelligence+%26+ML;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full-Stack+Development+Enthusiast;Exploring+Artificial+Intelligence+%26+ML;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
 
 <br/>
 
@@ -27,114 +27,163 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Samith Dissanayake**, an Applied Information Technology undergraduate with a passion for software development and emerging technologies.
+Hello! I'm **Samith Dissanayake**, an Applied Information Technology undergraduate at Sri Lanka Technology Campus, passionate about software engineering and emerging technologies.
 
-I enjoy exploring how technology can solve real-world problems, developing interactive web applications, and transforming ideas into practical digital solutions.
+I enjoy developing practical applications, designing responsive web interfaces, exploring artificial intelligence, and solving real-world problems through technology.
 
-- 🎓 Applied Information Technology
-- 💻 Interested in Full-Stack Web Development
+- 🎓 Bachelor of Applied Information Technology
+- 💻 Interested in Full-Stack Software Development
+- 🌐 Interested in Web Design and Application Development
 - 🤖 Exploring Artificial Intelligence and Machine Learning
 - 📊 Interested in Data Analytics and Data Visualization
-- 🎨 Passionate about responsive web design and UI/UX
-- 🌱 Continuously improving my programming and problem-solving skills
-- 🚀 Focused on building practical projects and expanding my developer portfolio
+- 🧪 Interested in Software Quality Assurance and API Testing
+- 🚀 Continuously learning and building practical projects
 
-**My philosophy:** Learn continuously, build consistently, and improve every day.
+**My Philosophy:** Learn continuously, build consistently, and improve every day.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Technical Skills
 
 ### 💻 Programming Languages
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
 ### 🌐 Frontend Development
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 </p>
 
-### ⚙️ Backend Development
+### ⚙️ Backend Development & Frameworks
 
-<p>
-<img src="https://img.shields.io/badge/Python_Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<p align="left">
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### 🗄️ Database & Tools
+### 🗄️ Database Technologies
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Microsoft_Access-A4373A?style=for-the-badge&logo=microsoftaccess&logoColor=white" />
 </p>
 
 ### 🤖 AI, Machine Learning & Data Analytics
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
+### 🧪 Software Testing & API Testing
+
+<p align="left">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Manual_Testing-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Test_Case_Design-0891B2?style=for-the-badge" />
+</p>
+
+### 🖥️ Development Tools & IDEs
+
+<p align="left">
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
 ### 🎨 UI/UX & Design
 
-<p>
+<p align="left">
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🩺 GlucoSense – Diabetes Risk Prediction System
+### 🩺 1. GlucoSense – Diabetes Risk Prediction System
 
 A machine learning-based web application designed to predict diabetes risk using patient information and health-related factors.
 
-**Technologies:** Python · Scikit-learn · Flask · React · SQL
+**Technologies:** Python · Scikit-learn · Flask · React · MySQL
 
 🔗 [View Project Repository](https://github.com/0667kavindu/GlucoSence_CIT310_01_26_3_Final_Year_Group_Project)
 
 ---
 
-### 🌐 Web Development Portfolio
+### 🌐 2. Web Development Projects
 
-Some web development projects I plan to build and publish:
+A collection of web development projects focused on responsive design, user experience and interactive functionality.
 
-| Project | Description | Technologies |
-|---|---|---|
-| 🌐 Personal Portfolio | Responsive personal developer website | HTML, CSS, JavaScript |
-| 🎨 Landing Page | Modern business landing page | HTML, CSS, JavaScript |
-| 🌦️ Weather Dashboard | Interactive weather information interface | JavaScript, API, CSS |
-| ✅ Task Manager | Task management application | HTML, CSS, JavaScript |
-| 🛍️ E-Commerce UI | Responsive online shopping interface | HTML, CSS, JavaScript |
-| 📊 Analytics Dashboard | Interactive data visualization dashboard | JavaScript, Power BI |
+**Technologies:** HTML · CSS · JavaScript · React
 
-*These are planned portfolio projects; repository links will be added as they are developed and published.*
+### 📊 3. Data Analytics & Visualization
+
+Exploring data analysis, visualization techniques and interactive dashboards to transform raw data into meaningful insights.
+
+**Technologies:** Python · Pandas · NumPy · Power BI
+
+### ⚙️ 4. Software Development Projects
+
+Developing software applications and backend systems using modern programming languages, frameworks and database technologies.
+
+**Technologies:** Java · Spring Boot · MySQL · Python
+
+---
+
+## 💡 Projects to Build & Showcase
+
+| Project | Technologies |
+|---|---|
+| 🌐 Personal Portfolio Website | HTML, CSS, JavaScript |
+| 🎨 Modern Landing Page | HTML, CSS, JavaScript |
+| 🌦️ Weather Dashboard | JavaScript, Weather API |
+| ✅ Task Management Application | React, JavaScript, CSS |
+| 🛍️ E-Commerce Frontend | HTML, CSS, JavaScript |
+| 📚 Library Management System | Java, Spring Boot, MySQL |
+| 📊 Interactive Analytics Dashboard | Python, Streamlit |
+
+*These are portfolio project ideas, not claims of completed projects.*
 
 ---
 
 ## 📚 Currently Learning & Exploring
 
-- Advanced JavaScript and React development
-- Responsive Web Design
-- Backend development and REST APIs
+- Advanced JavaScript and React Development
+- Java and Spring Boot Development
+- Backend Development and REST APIs
 - Data Structures and Algorithms
-- Machine Learning applications
-- Cloud computing and deployment
-- Professional software development practices
+- Artificial Intelligence and Machine Learning
+- Data Analytics and Visualization
+- Cloud Computing and Application Deployment
+- Software Quality Assurance and Testing
+
+---
+
+## 🌍 Languages
+
+- 🇱🇰 Sinhala
+- 🇬🇧 English
 
 ---
 
@@ -142,9 +191,9 @@ Some web development projects I plan to build and publish:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Samith96&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Samith96&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samith96&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samith96&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
@@ -176,8 +225,9 @@ Some web development projects I plan to build and publish:
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<!-- Add your LinkedIn profile link here -->
-<!-- Add your professional email address here -->
+<a href="mailto:satrapsrd@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -187,7 +237,9 @@ Some web development projects I plan to build and publish:
 
 ### 💡 "Great things are built one line of code at a time."
 
-**Thanks for visiting my profile!**
+**Thanks for visiting my GitHub profile!**
+
+⭐ Feel free to explore my repositories and connect with me.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:071426&height=120&section=footer" width="100%" />
 
